@@ -1,8 +1,9 @@
-const C = 'masroofi-v3';
-const ASSETS = ['./', 'index.html', 'manifest.json', 'icons/icon-192.png', 'icons/icon-512.png'];
+const C = 'masroofi-v4';
+const ASSETS = ['./', 'index.html', 'manifest.json', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 
+// Cache each file on its own, so one missing file never blocks the app from installing.
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(C).then(c => c.addAll(ASSETS)));
+  e.waitUntil(caches.open(C).then(c => Promise.allSettled(ASSETS.map(a => c.add(a)))));
   self.skipWaiting();
 });
 
