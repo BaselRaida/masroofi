@@ -1,4 +1,4 @@
-const C = 'masroofi-v8';
+const C = 'masroofi-v9';
 const ASSETS = ['./', 'index.html', 'manifest.json', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
 
 // Cache each file on its own, so one missing file never blocks the app from installing.

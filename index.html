@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>مصروفي</title>
 <meta name="description" content="مصروفك الشهري ببساطة: كم صرفت، على ماذا، وكم بقي لك">
-<meta name="theme-color" content="#F7F3EC">
+<meta name="theme-color" content="#C99E42">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
@@ -577,7 +577,7 @@ function navHtml(){
 function render(keep){
   const dark=S.settings.theme==='dark';
   document.documentElement.dataset.theme=dark?'dark':'light';
-  document.querySelector('meta[name=theme-color]').content=dark?'#0E0C09':'#F7F3EC';
+  document.querySelector('meta[name=theme-color]').content='#C99E42';
   const v=document.getElementById('view');
   v.innerHTML=({exp:vExp,inc:vInc,plan:vPlan,more:vMore}[view]||vExp)();
   if(!keep){v.style.animation='none';void v.offsetWidth;v.style.animation='';window.scrollTo(0,0)}
